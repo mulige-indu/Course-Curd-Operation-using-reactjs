@@ -47,7 +47,7 @@ const AllCourses = () => {
               <h1>Duration Of The Course :{Duraction}</h1>
               </div>
               <div className=' w-full flex justify-center gap-8'>
-                <Link onClick={() => { addtocart(id, title,image) }} className='bg-cyan-500 h-10 w-25 flex justify-center items-center text-amber-900 rounded-[8px]'>Add to Cart</Link>
+                <Link onClick={() => { addtocart(id, title,image) }} className='bg-cyan-900 h-10 w-25 flex justify-center items-center text-amber-900 rounded-[8px]'>Add to Cart</Link>
                 <Link to={`/editecourse/${id}`} state={ele} className='bg-cyan-500 h-10 w-20 flex justify-center items-center text-amber-900 rounded-[8px]'>Edit</Link>
                 <Link onClick={()=>{deletesingleCourse(id)}} state={course} className='bg-cyan-500 h-10 w-20 flex justify-center items-center text-red-600  rounded-[8px]'>Delete</Link>
               </div>
